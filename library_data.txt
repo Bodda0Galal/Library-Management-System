@@ -1,0 +1,6 @@
+BOOK|B101|Clean Code|Robert C. Martin|true|Abdelrahman
+BOOK|B102|Effective Java|Joshua Bloch|false|
+MAGAZINE|M201|National Geographic|145|false|
+MAGAZINE|M202|IEEE Spectrum|88|false|
+BOOK|B2345|Good People|Patmeena Sabit|false|
+MAGAZINE|M762|Egypt Today|26|false|
